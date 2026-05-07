@@ -1,1 +1,24 @@
-Welcome to the TTSTextReader_Support wiki!
+# TTSTextReader 지원 센터 (Support Wiki)
+
+TTSTextReader를 이용해 주셔서 감사합니다. 이 위키는 사용자가 앱을 원활하게 사용하고 발생할 수 있는 문제를 스스로 해결할 수 있도록 돕기 위해 제작되었습니다.
+
+---
+
+## 📂 카테고리
+
+### 1. [필수 초기 설정 가이드 (Getting Started)](./Getting-Started.md)
+*   앱 설치 직후 반드시 확인해야 할 권한 및 최적화 설정 안내
+
+### 2. [핵심 기능 매뉴얼 (Feature Guide)](./Feature-Guide.md)
+*   주요 버튼 설명, 데이터 관리 및 고급 설정 활용법
+
+### 3. [문제 해결 (Troubleshooting / FAQ)](./Troubleshooting.md)
+*   "소리가 안 나요", "화면이 멈췄어요" 등 빈번한 증상 해결 방법
+
+### 4. [고객 지원 및 피드백 (Support & Feedback)](./Support.md)
+*   로그 전송 방법 및 문의 채널 안내
+
+---
+
+> [!TIP]
+> **검색 기능 활용**: 상단의 검색창을 이용해 키워드(예: "배터리", "볼륨")를 입력하면 관련 도움말을 빠르게 찾을 수 있습니다.
