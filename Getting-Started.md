@@ -1,37 +1,43 @@
-# 필수 초기 설정 가이드 (Getting Started)
+# Getting Started
 
-앱을 설치한 후, 최상의 경험을 위해 아래 설정을 먼저 완료해 주세요.
+*[한국어](./Getting-Started.ko.md)*
 
-## 1. 필수 권한 허용 안내
-TTSTextReader는 고품질 TTS 서비스를 제공하기 위해 다음과 같은 권한을 요청합니다.
+After installing the app, please complete the setup below for the best experience.
 
-*   **파일 및 미디어 접근 (필수)**: 기기에 저장된 텍스트 파일(.txt)을 불러와 읽기 위해 필요합니다.
-*   **알림 (권한)**: 백그라운드에서 책을 읽어줄 때, 상단바 컨트롤러를 통해 재생/정지를 제어하기 위해 필요합니다.
-*   **인터넷 접근**: 고품질 AI 음성 모델을 최초 다운로드할 때 필요합니다. (다운로드 후엔 오프라인 사용 가능)
+## 1. Permissions
+
+TTSTextReader asks for the following permissions in order to provide high-quality text-to-speech.
+
+*   **Files and media (required)**: needed to open text files stored on your device.
+*   **Notifications**: needed to show playback controls in the notification shade while the app reads in the background.
+*   **Internet access**: needed only to download AI voice models the first time. Once downloaded, synthesis works offline.
 
 > [!NOTE]
-> 권한을 거부할 경우 파일 목록이 보이지 않거나 백그라운드 재생이 중단될 수 있습니다.
+> If you deny these permissions, your file list may not appear or background playback may stop.
 
 ---
 
-## 2. 백그라운드 실행 최적화 (배터리 설정)
-안드로이드나 iOS 시스템은 배터리 절약을 위해 오랫동안 실행되는 앱을 강제로 종료할 수 있습니다. 중단 없는 독서를 위해 다음 설정을 권장합니다.
+## 2. Background playback (battery settings)
 
-### 안드로이드 (Android)
-1.  앱 아이콘을 길게 누름 > **'앱 정보'** (i 아이콘) 선택
-2.  **'배터리'** 또는 **'배터리 최적화'** 메뉴 진입
-3.  **'제한 없음'** 또는 **'최적화하지 않음'**으로 설정
+Android and iOS may shut down long-running apps to save battery. For uninterrupted listening, we recommend the settings below.
+
+### Android
+1.  Long-press the app icon > select **App info** (the i icon)
+2.  Open **Battery** or **Battery optimization**
+3.  Set it to **Unrestricted** or **Don't optimize**
 
 ### iOS
-1.  설정 > TTSTextReader 선택
-2.  **'백그라운드 앱 새로고침'** 활성화 확인
+1.  Settings > TTSTextReader
+2.  Make sure **Background App Refresh** is enabled
 
 ---
 
-## 3. 최초 AI 모델 다운로드
-앱을 처음 실행하면 고품질 음성 합성을 위한 AI 모델(MeloTTS 등)을 다운로드합니다.
-*   **안정적인 Wi-Fi 환경**에서 다운로드를 권장합니다.
-*   모델 파일은 약 100~200MB 정도의 용량을 차지합니다.
+## 3. First voice model download
+
+The first time you run the app, it downloads an AI voice model for high-quality speech.
+
+*   We recommend downloading over **a stable Wi-Fi connection**.
+*   Model files take roughly 100–200 MB of storage.
 
 ![Onboarding Screen](./images/onboarding_mockup.png)
-*최초 실행 시 나타나는 모델 다운로드 화면 예시*
+*The model download screen shown on first launch*

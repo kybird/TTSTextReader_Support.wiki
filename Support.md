@@ -1,36 +1,39 @@
-# 고객 지원 및 피드백 (Support & Feedback)
+# Support & Feedback
 
-사용 중 불편한 점이나 제안 사항이 있다면 언제든지 문의해 주세요.
+If something is not working or you have a suggestion, please get in touch.
 
-## 1. 진단 로그 보내는 방법
-문제를 정확하게 파악하기 위해 '진단 로그'를 함께 보내주시는 것이 좋습니다.
+## 1. Sending a diagnostic log
 
-1.  앱 하단 **[설정]** 탭 진입
-2.  **[진단 및 문제 해결]** 섹션의 **'진단 데이터 보내기'** 버튼 클릭
-3.  확인 창에서 '전송' 선택
+Sending a diagnostic log along with your report helps us pinpoint the problem.
+
+1.  Open the **Settings** tab at the bottom of the app
+2.  Under **Diagnostics & troubleshooting**, tap **Send diagnostic data**
+3.  Confirm to send
 
 > [!NOTE]
-> 전송되는 로그에는 기기 모델, OS 버전, 앱 내부 에러 메시지만 포함되며, **사용자의 개인적인 파일 내용은 포함되지 않습니다.**
+> Logs contain only your device model, OS version, and internal error messages. **The contents of your personal files are never included.**
 
 ---
 
-## 2. 문의 템플릿
-메일(kybirdlabs@gmail.com)로 문의하실 때 아래 양식을 활용해 주시면 더 정확한 답변을 받으실 수 있습니다.
+## 2. Contact template
+
+When emailing kybirdlabs@gmail.com, this format helps us respond accurately.
 
 ```text
-[문의 제목]: (예: 재생 중 멈춤 현상 제보)
-[기기 정보]: (예: 갤럭시 S23 / Android 14)
-[발생 시간]: (예: 2026-05-07 오후 2시경)
-[상세 내용]: 문제를 겪으신 상황을 자세히 적어주세요.
-[재현 경로]: (예: 파일 열기 -> 3페이지 이동 -> 재생 버튼 클릭 시 발생)
+[Subject]: (e.g. Playback freezes during reading)
+[Device]: (e.g. Galaxy S23 / Android 14)
+[When it happened]: (e.g. 2026-05-07, around 2 PM)
+[Details]: Describe what you were doing when the problem occurred.
+[Steps to reproduce]: (e.g. Open file -> go to page 3 -> tap play)
 ```
 
 ---
 
-## 3. 운영 정책
-*   **답변 시간**: 평일 기준 24~48시간 이내에 답변을 드리기 위해 최선을 다하고 있습니다.
-*   **개인정보 처리**: 문의 시 제공해주신 이메일 주소와 정보는 문제 해결 목적으로만 사용되며, 해결 후 안전하게 관리됩니다.
+## 3. Our policy
+
+*   **Response time**: we aim to reply within 24–48 hours on business days.
+*   **Your information**: the email address and details you send are used only to resolve your issue.
 
 ---
 
-[개인정보처리방침 확인](https://gist.githubusercontent.com/kybird/dfbde65f7f1360d13aa0795819940e4e/raw/privacy_policy.md) | [이용약관 확인](https://gist.githubusercontent.com/kybird/ea2204e3a4784d2d104a92be59cb4e9c/raw/terms_of_service.md)
+[Privacy Policy](https://gist.githubusercontent.com/kybird/dfbde65f7f1360d13aa0795819940e4e/raw/privacy_policy.md) | [Terms of Service](https://gist.githubusercontent.com/kybird/ea2204e3a4784d2d104a92be59cb4e9c/raw/terms_of_service.md) | [Account & Data Deletion](./Account-Deletion.md) | [한국어](./Support.ko.md)

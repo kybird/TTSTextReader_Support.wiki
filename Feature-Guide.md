@@ -1,30 +1,33 @@
-# 핵심 기능 매뉴얼 (Feature Guide)
+# Feature Guide
 
-TTSTextReader의 주요 기능을 100% 활용하는 방법을 안내합니다.
+*[한국어](./Feature-Guide.ko.md)*
 
-## 1. 주요 UI 및 버튼 설명
+How to get the most out of TTSTextReader.
+
+## 1. Main controls
 ![Main Viewer UI](./images/viewer_ui_mockup.png)
 
-*   **재생/정지 버튼**: 텍스트 읽기를 시작하거나 멈춥니다.
-*   **이동 바 (Slider)**: 파일의 원하는 위치로 빠르게 이동합니다.
-*   **북마크**: 중요한 위치를 저장하여 나중에 다시 볼 수 있습니다.
-*   **TTS 설정 (톱니바퀴)**: 목소리 종류, 속도, 피치를 조절합니다.
+*   **Play / Pause**: starts or stops reading.
+*   **Slider**: jumps quickly to any position in the file.
+*   **Bookmark**: saves a position so you can return to it later.
+*   **TTS settings (gear icon)**: adjusts voice, speed, and pitch.
 
 ---
 
-## 2. 데이터 관리
-TTSTextReader는 사용자의 프라이버시를 위해 데이터를 다음과 같이 관리합니다.
+## 2. Your data
 
-*   **로컬 저장**: 불러온 텍스트 파일과 읽기 기록은 기기 내부에만 저장됩니다. 외부 서버로 파일이 전송되지 않습니다.
-*   **백업 및 동기화**: (프리미엄 기능) 구글 계정 로그인을 통해 여러 기기 간에 '읽기 진행률'을 동기화할 수 있습니다.
-*   **기록 초기화**: 설정 > '읽기 기록 초기화'를 통해 모든 데이터를 삭제할 수 있습니다.
+*   **Stored on your device**: the files you open and your reading history stay on your device. File contents are never uploaded to a server.
+*   **Backup and sync**: if you sign in with a Google account, your reading position can sync across devices. Only the file name and reading position are synced — never the contents of your documents.
+*   **Clear history**: Settings > **Reset reading history** removes your reading progress and recent file list.
+*   **Delete your account**: see [Account & Data Deletion](./Account-Deletion.md).
 
 ---
 
-## 3. 고급 설정 활용
-*   **테마 커스텀**: 시스템 설정에 맞춘 라이트/다크 모드를 지원합니다. (설정 > 테마 설정)
-*   **가상화 렌더링**: 수만 줄이 넘는 초대형 텍스트 파일도 렉 없이 부드럽게 스크롤할 수 있는 엔진이 탑재되어 있습니다.
-*   **리소스 관리**: 설정 > '저장공간 관리'에서 더 이상 사용하지 않는 음성 모델을 삭제하여 용량을 확보할 수 있습니다.
+## 3. Advanced settings
+
+*   **Theme**: light and dark modes, including following your system setting (Settings > Theme).
+*   **Large file handling**: text files with tens of thousands of lines scroll smoothly.
+*   **Storage management**: Settings > **Manage model storage** lets you delete voice models you no longer use to free up space.
 
 > [!TIP]
-> 이어폰의 버튼(재생/일시정지)을 사용하여 화면을 켜지 않고도 독서를 제어할 수 있습니다.
+> You can use the play/pause button on your earphones to control reading without turning on the screen.

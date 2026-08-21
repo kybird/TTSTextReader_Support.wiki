@@ -1,33 +1,35 @@
-# 문제 해결 (Troubleshooting / FAQ)
+# Troubleshooting / FAQ
 
-자주 발생하는 문제에 대한 해결 방법입니다.
+*[한국어](./Troubleshooting.ko.md)*
 
-## 1. 빈번한 증상 체크리스트
+Solutions to the problems we see most often.
 
-### Q. 소리가 나지 않아요.
-1.  기기의 **미디어 볼륨**이 켜져 있는지 확인해 주세요.
-2.  블루투스 이어폰이 연결되어 있는지, 혹은 다른 앱에서 오디오를 점유하고 있는지 확인해 주세요.
-3.  설정 > TTS 설정에서 다른 **목소리 엔진**으로 변경해 보세요.
+## 1. Common symptoms
 
-### Q. 화면이 멈췄거나 응답이 없어요.
-1.  앱을 완전히 종료했다가 다시 실행해 주세요.
-2.  매우 큰 파일(100MB 이상)을 처음 불러올 때는 인덱싱을 위해 잠시 시간이 걸릴 수 있습니다.
+### Q. There is no sound.
+1.  Check that your device's **media volume** is turned up.
+2.  Check whether Bluetooth earphones are connected, or whether another app is holding the audio output.
+3.  Try a different **voice engine** under Settings > TTS settings.
 
----
+### Q. The screen is frozen or unresponsive.
+1.  Close the app completely and open it again.
+2.  Very large files (100 MB or more) can take a moment to index the first time you open them.
 
-## 2. 최소 사양 안내
-원활한 AI 음성 합성을 위해 다음 사양 이상의 기기를 권장합니다.
-
-*   **Android**: Android 9.0 (Pie) 이상, RAM 4GB 이상 권장
-*   **iOS**: iOS 14.0 이상 권장
+### Q. Playback stops when the screen turns off.
+1.  See [Getting Started](./Getting-Started.md) and set battery optimization to **Unrestricted**.
+2.  Some manufacturers apply extra background limits; check your device's battery settings for a per-app allowance.
 
 ---
 
-## 3. 알려진 이슈 (Known Issues)
-현재 인지하고 있으며 다음 업데이트에서 개선될 예정인 항목입니다.
+## 2. Recommended device
 
-*   [v1.0.1 예정] 특정 특수문자가 포함된 문장에서 읽기 속도가 일시적으로 느려지는 현상
-*   [v1.0.1 예정] 다크 모드 전환 시 일부 아이콘 색상이 즉시 반영되지 않는 현상
+*   **Android**: Android 9.0 (Pie) or newer, 4 GB RAM or more recommended
+*   **iOS**: iOS 14.0 or newer recommended
 
-> [!IMPORTANT]
-> 문제가 지속될 경우 [고객 지원](./Support.md) 메뉴를 통해 로그를 보내주시면 빠른 분석이 가능합니다.
+AI voice synthesis runs entirely on your device, so more memory generally means smoother playback.
+
+---
+
+## 3. Still stuck?
+
+If the problem continues, send us a diagnostic log through [Support & Feedback](./Support.md). Logs let us identify the cause much faster than a description alone.

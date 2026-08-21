@@ -1,24 +1,29 @@
-# TTSTextReader 지원 센터 (Support Wiki)
+# TTSTextReader Support Wiki
 
-TTSTextReader를 이용해 주셔서 감사합니다. 이 위키는 사용자가 앱을 원활하게 사용하고 발생할 수 있는 문제를 스스로 해결할 수 있도록 돕기 위해 제작되었습니다.
+Thank you for using TTSTextReader. This wiki helps you get the most out of the app and solve common problems on your own.
+
+*한국어 안내는 [여기](./Home.ko.md)를 참고해 주세요.*
 
 ---
 
-## 📂 카테고리
+## 📂 Categories
 
-### 1. [필수 초기 설정 가이드 (Getting Started)](./Getting-Started.md)
-*   앱 설치 직후 반드시 확인해야 할 권한 및 최적화 설정 안내
+### 1. [Getting Started](./Getting-Started.md)
+*   Permissions and battery settings to check right after installing
 
-### 2. [핵심 기능 매뉴얼 (Feature Guide)](./Feature-Guide.md)
-*   주요 버튼 설명, 데이터 관리 및 고급 설정 활용법
+### 2. [Feature Guide](./Feature-Guide.md)
+*   Main controls, data handling, and advanced settings
 
-### 3. [문제 해결 (Troubleshooting / FAQ)](./Troubleshooting.md)
-*   "소리가 안 나요", "화면이 멈췄어요" 등 빈번한 증상 해결 방법
+### 3. [Troubleshooting / FAQ](./Troubleshooting.md)
+*   Fixes for common symptoms such as no sound or an unresponsive screen
 
-### 4. [고객 지원 및 피드백 (Support & Feedback)](./Support.md)
-*   로그 전송 방법 및 문의 채널 안내
+### 4. [Support & Feedback](./Support.md)
+*   How to send diagnostic logs and how to contact us
+
+### 5. [Account & Data Deletion](./Account-Deletion.md)
+*   How to delete your account and what data is removed
 
 ---
 
 > [!TIP]
-> **빠른 탐색**: 아래 카테고리에서 원하는 주제를 선택하면 상세 도움말로 이동합니다. 모바일 앱에서도 같은 콘텐츠를 앱 내에서 바로 볼 수 있습니다.
+> Pick a category above to jump to the detailed guide. The same content is available inside the mobile app.
